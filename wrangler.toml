@@ -1,6 +1,7 @@
 name = "message-relay"
 main = "worker.js"
 compatibility_date = "2024-01-01"
+account_id = "785f044e82e60c732da21870e23a9641"
 
 [vars]
-DISCORD_WEBHOOK = "https://discord.com/api/webhooks/1579816377987113022/hPNfI9HFEmjr9FrU0T34J8bs88yAXN4wY9DZxbs5Bi6UMgqMJobS2roX9J-oo6wXZqtI"
+DISCORD_WEBHOOK = "https://discord.com/api/webhooks/1579816377987113022/hPNfI9HFEmjr9FrU0T34J8bs88yAXN4wY9DZxbs5Bi6UMgqMJobS2roX9J-oo
